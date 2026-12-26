@@ -1,0 +1,14 @@
+{
+  "adsEnabled": true,
+  "interstitialEveryN": 2,
+  "promo": {
+    "enabled": false,
+    "id": "ornek-kampanya-01",
+    "badge": "Önerilen",
+    "title": "Örnek Kitap / Marka Tanıtımı",
+    "subtitle": "Açmak için enabled değerini true yapıp başlık, görsel ve linki değiştir.",
+    "imageURL": "",
+    "linkURL": "https://auludag.github.io/sozkare-legal/",
+    "ctaLabel": "İncele →"
+  }
+}
