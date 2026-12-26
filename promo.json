@@ -1,14 +1,37 @@
 {
   "adsEnabled": true,
   "interstitialEveryN": 2,
-  "promo": {
-    "enabled": false,
-    "id": "ornek-kampanya-01",
-    "badge": "Önerilen",
-    "title": "Örnek Kitap / Marka Tanıtımı",
-    "subtitle": "Açmak için enabled değerini true yapıp başlık, görsel ve linki değiştir.",
-    "imageURL": "",
-    "linkURL": "https://auludag.github.io/sozkare-legal/",
-    "ctaLabel": "İncele →"
-  }
+  "maxPromosToShow": 1,
+  "promos": [
+    {
+      "enabled": false,
+      "id": "kitap-01",
+      "badge": "Önerilen",
+      "title": "Günün Kitap Önerisi",
+      "subtitle": "Okumayı sevenlere sade bir roman.",
+      "imageURL": "",
+      "linkURL": "https://auludag.github.io/sozkare-legal/",
+      "ctaLabel": "İncele →"
+    },
+    {
+      "enabled": false,
+      "id": "cikolata-01",
+      "badge": "Tanıtım",
+      "title": "Kahve Yanı Çikolata",
+      "subtitle": "Keyifli bir bulmaca molasına eşlik eder.",
+      "imageURL": "",
+      "linkURL": "https://auludag.github.io/sozkare-legal/",
+      "ctaLabel": "İncele →"
+    },
+    {
+      "enabled": false,
+      "id": "sozkare-01",
+      "badge": "Kardeş Uygulama",
+      "title": "SözKare — Türkçe Kare Bulmaca",
+      "subtitle": "150 çevrimdışı Türkçe kelime bulmacası.",
+      "imageURL": "",
+      "linkURL": "https://apps.apple.com/app/id6850382281",
+      "ctaLabel": "App Store'da Aç →"
+    }
+  ]
 }
